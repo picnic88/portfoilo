@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-const links = ['About', 'Skills', 'Projects', 'Contact'];
+const links = ['About', 'Activity', 'Skills', 'Projects', 'Contact'];
 
 export default function Header() {
   const [open, setOpen] = useState(false);
